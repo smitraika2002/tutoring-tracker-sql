@@ -1,0 +1,7 @@
+## PATH problem
+- What happened: `psql --version` said "command not found"
+- What PATH is (my words): A list of folders my Mac checks when I type a
+  command. If a program's folder isn't on the list, the Mac can't find it,
+  even if it's installed.
+- How I fixed it: I added Postgres.app's bin folder to PATH in ~/.zshrc,
+  then ran `source ~/.zshrc` to reload it.
